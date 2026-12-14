@@ -6,7 +6,7 @@
 
 [![smithery badge](https://smithery.ai/badge/callbk/finlight)](https://smithery.ai/servers/callbk/finlight) [![finlight-mcp MCP server](https://glama.ai/mcp/servers/callbk/finlight-mcp/badges/score.svg)](https://glama.ai/mcp/servers/callbk/finlight-mcp) [![npm](https://img.shields.io/npm/v/finlight-mcp)](https://www.npmjs.com/package/finlight-mcp)
 
-Real-time financial news for AI agents. Connect Claude, ChatGPT, Cursor, or any MCP client to [finlight](https://finlight.me), a financial news API covering global markets, geopolitics, and company-level news with sentiment analysis and entity tagging.
+Real-time financial news for AI agents. Connect Claude, ChatGPT, Gemini, Cursor, or any MCP client to [finlight](https://finlight.me), a financial news API covering global markets, geopolitics, and company-level news with sentiment analysis and entity tagging.
 
 **Endpoint:** `https://mcp.finlight.me` (remote, streamable HTTP)
 **Auth:** OAuth 2.0 (you'll be prompted for your finlight API key during connection)
@@ -63,6 +63,54 @@ Add to your MCP settings (`.cursor/mcp.json`):
 ### ChatGPT (developer mode / connectors)
 
 Add `https://mcp.finlight.me` as a remote MCP server and complete the OAuth flow with your API key.
+
+### Gemini CLI
+
+Install the extension:
+
+```bash
+gemini extensions install https://github.com/callbk/finlight-mcp
+```
+
+Then run `/mcp auth finlight` inside Gemini CLI and paste your finlight API key once. You can also add the server to `~/.gemini/settings.json` by hand:
+
+```json
+{
+  "mcpServers": {
+    "finlight": {
+      "type": "http",
+      "url": "https://mcp.finlight.me"
+    }
+  }
+}
+```
+
+To skip OAuth, add `"headers": { "X-API-Key": "your-api-key" }` to the server entry.
+
+### Gemini API (Google Gen AI SDK)
+
+Pass the MCP session to `mcpToTool`. Gemini then calls the finlight tools on its own:
+
+```js
+import { GoogleGenAI, mcpToTool } from '@google/genai';
+import { Client } from '@modelcontextprotocol/sdk/client/index.js';
+import { StreamableHTTPClientTransport } from '@modelcontextprotocol/sdk/client/streamableHttp.js';
+
+const client = new Client({ name: 'my-app', version: '1.0.0' });
+await client.connect(
+  new StreamableHTTPClientTransport(new URL('https://mcp.finlight.me'), {
+    requestInit: { headers: { 'X-API-Key': process.env.FINLIGHT_API_KEY } },
+  }),
+);
+
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const res = await ai.models.generateContent({
+  model: 'gemini-3.5-flash-lite',
+  contents: 'What is the latest news on NVDA?',
+  config: { tools: [mcpToTool(client)] },
+});
+console.log(res.text);
+```
 
 ### Stdio / local usage
 

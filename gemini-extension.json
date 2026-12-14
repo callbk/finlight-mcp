@@ -1,0 +1,11 @@
+{
+  "name": "finlight",
+  "version": "1.0.3",
+  "description": "Real-time financial news for AI agents: search by ticker, company, event and source, with sentiment and entities.",
+  "mcpServers": {
+    "finlight": {
+      "type": "http",
+      "url": "https://mcp.finlight.me"
+    }
+  }
+}
