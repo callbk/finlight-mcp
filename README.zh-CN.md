@@ -5,6 +5,8 @@
 `mcp-name: me.finlight/news`
 
 [![smithery badge](https://smithery.ai/badge/callbk/finlight)](https://smithery.ai/servers/callbk/finlight) [![finlight-mcp MCP server](https://glama.ai/mcp/servers/callbk/finlight-mcp/badges/score.svg)](https://glama.ai/mcp/servers/callbk/finlight-mcp) [![npm](https://img.shields.io/npm/v/finlight-mcp)](https://www.npmjs.com/package/finlight-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-callbk-finlight-mcp-fb3b82ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-callbk-finlight-mcp-fb3b82ae)
+
 
 面向 AI 代理的实时财经新闻。将 Claude、ChatGPT、Cursor 或任何 MCP 客户端连接到 [finlight](https://finlight.me/zh)。finlight 是一个财经新闻 API，覆盖全球市场、地缘政治和公司层面的新闻，并提供情感分析和公司实体标注。
 
