@@ -5,6 +5,8 @@
 `mcp-name: me.finlight/news`
 
 [![smithery badge](https://smithery.ai/badge/callbk/finlight)](https://smithery.ai/servers/callbk/finlight) [![finlight-mcp MCP server](https://glama.ai/mcp/servers/callbk/finlight-mcp/badges/score.svg)](https://glama.ai/mcp/servers/callbk/finlight-mcp) [![npm](https://img.shields.io/npm/v/finlight-mcp)](https://www.npmjs.com/package/finlight-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-callbk-finlight-mcp-fb3b82ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-callbk-finlight-mcp-fb3b82ae)
+
 
 AI 에이전트를 위한 실시간 금융 뉴스. Claude, ChatGPT, Cursor를 비롯한 모든 MCP 클라이언트를 [finlight](https://finlight.me/ko)에 연결할 수 있습니다. finlight는 글로벌 시장, 지정학, 기업 단위 뉴스를 다루는 금융 뉴스 API로, 감성 분석과 기업 엔티티 태깅을 제공합니다.
 

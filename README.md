@@ -5,6 +5,8 @@
 `mcp-name: me.finlight/news`
 
 [![smithery badge](https://smithery.ai/badge/callbk/finlight)](https://smithery.ai/servers/callbk/finlight) [![finlight-mcp MCP server](https://glama.ai/mcp/servers/callbk/finlight-mcp/badges/score.svg)](https://glama.ai/mcp/servers/callbk/finlight-mcp) [![npm](https://img.shields.io/npm/v/finlight-mcp)](https://www.npmjs.com/package/finlight-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-callbk-finlight-mcp-fb3b82ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-callbk-finlight-mcp-fb3b82ae)
+
 
 Real-time financial news for AI agents. Connect Claude, ChatGPT, Gemini, Cursor, or any MCP client to [finlight](https://finlight.me), a financial news API covering global markets, geopolitics, and company-level news with sentiment analysis and entity tagging.
 

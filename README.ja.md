@@ -5,6 +5,8 @@
 `mcp-name: me.finlight/news`
 
 [![smithery badge](https://smithery.ai/badge/callbk/finlight)](https://smithery.ai/servers/callbk/finlight) [![finlight-mcp MCP server](https://glama.ai/mcp/servers/callbk/finlight-mcp/badges/score.svg)](https://glama.ai/mcp/servers/callbk/finlight-mcp) [![npm](https://img.shields.io/npm/v/finlight-mcp)](https://www.npmjs.com/package/finlight-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-callbk-finlight-mcp-fb3b82ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-callbk-finlight-mcp-fb3b82ae)
+
 
 AI エージェント向けのリアルタイム財経ニュース。Claude、ChatGPT、Cursor をはじめ、あらゆる MCP クライアントを [finlight](https://finlight.me/ja) に接続できます。finlight は、グローバル市場、地政学、企業レベルのニュースをカバーする金融ニュース API で、センチメント分析と企業エンティティのタグ付けを提供します。
 
